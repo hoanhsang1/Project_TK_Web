@@ -1,0 +1,33 @@
+.container_challenges {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    height: 100%;
+    background-color: var(--white-color);
+    margin-top: 36px;
+}
+
+.container_challenges .item_practice {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    width: 100%;
+    position: relative;
+
+}
+
+.progress-bar {
+    width: 100%;
+    height: 6px;
+    background-color: #e6f5ec;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.progress-bar-fill {
+    height: 100%;
+    width: 0%; /* tiến trình: chỉnh con số này */
+    background-color: #80e4b4;
+}

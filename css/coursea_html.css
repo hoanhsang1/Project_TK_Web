@@ -1,0 +1,115 @@
+.course_info-benefit {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(0, 0, 0, .06);
+}
+
+.benefit_tital {
+    font-size: 18px;
+    width: 100%;
+}
+
+.benefits-list {
+    font-size: 14px;
+}
+
+.benefit-item {
+    display: flex;
+    margin-bottom: 14px;
+}
+
+.benefit-item i {
+    color: var(--main-color);
+}
+
+.course_info-benefit {
+
+}
+
+.course_info-subjectTital {
+    font-size: 16px;
+    font-weight: 600;
+    width: 100%;
+    padding: 14px 30px 14px 48px;
+    background-color: #F5F5F5;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+
+.course_info-subjectTital i {
+    color: var(--main-color);
+}
+
+.course_info-subject {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    font-weight: 400;
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    cursor: pointer;
+}
+
+.course_info-subSubject {
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 48px;
+    padding: 0 30px 0 48px;
+    border-bottom: 1px solid rgba(0, 0, 0, .03);
+    overflow: hidden;
+    font-size: 1.4rem;
+    line-height: 1.5;
+    color: var(--text-color);
+}
+
+
+
+.subject_list {
+    width: 100%;
+    display: none;
+}
+.subject_list.show {
+    display: block;
+}
+
+.slidebar_coures {
+    position: fixed;
+    right: 0;
+    top: 56px;
+}
+
+.slidebar_coures-content {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.slidebar_coures-content .watching iframe{
+    border-radius: 10px;
+}
+
+.slidebar_coures-content .tital {
+    text-align: center;
+    font-size: 24px;
+    color: var(--main-color);
+    font-weight: 700;
+}
+
+.slidebar_coures-content .short_desc {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.slidebar_coures-content .desc {
+    display: flex;
+    justify-content: left;
+    font-size: 14px;
+    width: 100%;
+}

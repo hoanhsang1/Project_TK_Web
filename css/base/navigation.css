@@ -1,0 +1,66 @@
+@import url(./css/base/base.css);
+.category {
+    position: sticky;
+    top: 56px;
+    left: 0;
+    bottom: 0;
+    z-index: 1;
+    height: calc(100vh - 56px);
+    padding-top: 10px;
+    background-color: var(--white-color);
+    padding-left: 0.8rem;
+    overflow-y: auto;
+
+}
+
+.category .category_title {
+    font-size: var(--text-size);
+    margin-left: 0.8rem;
+}
+
+.category .category_list {
+    margin-left: 20px;
+}
+
+.category .category_list .category_item {
+    
+}
+
+.category .category_list .category_item-link {
+    position: relative;
+    font-size: var(--text-size);
+    color: var(--text-color);
+    line-height: 1.5;
+    text-decoration: none;
+    display: flex;
+    align-items: center;    /* canh giữa theo chiều dọc */
+    gap: 8px;   
+}
+
+.category .category_list .category_item-link i {
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center; 
+}
+
+.category .category_list .category_item-link:hover {
+    color: var(--main-color);
+    cursor: pointer;
+}
+
+.category .category_list .category_item-link::after {
+    content: ""; /* bắt buộc phải có nếu dùng ::after */
+    display: block;
+    position: absolute;
+    left: -2.5rem;
+    top: 0;
+    height: 0;
+    width: 3px;
+    transition: height 0.3s ease;
+    background-color: var(--main-color);
+}
+
+.category .category_list .category_item-link:hover::after {
+    height: 100%;
+}

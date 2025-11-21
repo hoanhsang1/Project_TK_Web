@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dep up</title>
+    <link rel="icon" href="./assets/icon/logo.svg">
+    <link rel="stylesheet" href="./css/base/base.css">
+    <link rel="stylesheet" href="./css/path.css">
+</head>
+<body class="fade-in">
+    <div data-include="baseHtml/header-login.html"></div>
+    <div class="container">
+        <div class="grid">
+            <div class="grid__row">
+                <div class="grid__column-2" data-include="baseHtml/navigation.html"></div>
+                <div class="grid__column-10">
+                    <div class="couserPage_header card__element p-32 margin-16">
+                        <h1 class="title">Learning Paths</h1>
+                        <p class="title-sub">Create a learning path to set yourself a goal. Follow a structured way to learn and track your<br>progress as you improve.</p>
+                        <div id="createPath_btn" class="path"><a href="#">Create New Learning Path</a></div>
+                    </div>
+                    <div id="your_path" class="couserPage_header card__element p-32 margin-16">
+                        <h2 class="title font__size-20">Your Learning Paths</h2>
+                        <p class="title-sub">No Learning Path yet. Create one to start tracking your progress.</p>
+                    </div>
+                    <div class="hide createLearningPath card__element p-32 margin-16">
+                        <h2 class="title font__size-20">Create Learning Path</h2>
+                        <div class="optionCreatePath">
+                            <div class="grid">
+                                <div class="grid__row">
+                                    <div class="grid__column-3">
+                                        <div class="SelectField">
+                                            <div class="SelectField_title margin__bot-16">Select a Predefined Path</div>
+                                            <div class="SelectField_option">Frontend Development</div>
+                                            <div class="SelectField_option">Backend Development</div>
+                                            <div class="SelectField_option">Fullstack Development</div>
+                                            <div class="SelectField_option">Mobile Development</div>
+                                            <div class="SelectField_option">Data Analytics</div>
+                                        </div>
+                                    </div>
+                                    <div class="grid__column-9">
+                                        <div class="SelectField_title margin__bot-16">Or pick one or more topics you want to learn</div>
+                                        <div class="couserPage_Menunav margin__bot-16">
+                                            <ul class="couserPage_nav">
+                                                <li><a href="">All</a></li>
+                                                <li><a href="">Programming</a></li>
+                                                <li><a href="">Web Development</a></li>
+                                                <li><a href="">Databases & Backend</a></li>
+                                                <li><a href="">Data Analytics</a></li>
+                                            </ul>
+                                            <div class="couserPage_search">
+                                                <input class="" type="search" name="" id="" placeholder="Filter by name">
+                                                <i class="fa-solid fa-magnifying-glass"></i>
+                                            </div>
+                                        </div>
+                                        <div id="js-select_subject" class="select_subject">
+                                           
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="btn_from">
+                            <div class="btn-cancel">Cancel</div>
+                            <div class="btn-create">Create Learning Path</div>
+                        </div>
+                    </div>
+                    <div class="list_couser hide card__element p-32 margin-16"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        // show cousera
+        const show_cousera = document.querySelector(".btn-create")
+        const lst_cousera = document.querySelector(".list_couser")
+        show_cousera.addEventListener("click",()=>{
+            path_list.classList.add("hide")
+            CreatePath.classList.add("hide")
+            lst_cousera.classList.remove("hide")
+            Allcousers.forEach(el=>{
+            lst_cousera.innerHTML += `
+                <div class="card__courser-item reveal">
+                    <div class="card__courser-logo ${el.logo} logo__size-60"></div>
+                    <div class="card__courser-desc">
+                        <h1 class="card__courser-name">${el.h1}</h1>
+                        <p class="card__courser-info">${el.info}</p>
+                        <p class="card__courser-infoUser">${el.info_user}</p>
+                    </div>
+                    <div class="card__courser-btn"><a href="./courses.html">Start Now</a></div>
+                </div>
+            `
+})
+        }) 
+        // sự kiện nút create
+        const create_btn = document.getElementById("createPath_btn")
+        const path_list = document.getElementById("your_path")
+        const CreatePath = document.querySelector(".createLearningPath")
+        create_btn.addEventListener("click",()=>{
+            path_list.classList.add("hide")
+            CreatePath.classList.remove("hide")
+            lst_cousera.classList.add("hide")
+        })
+
+        //sự kiện các btn
+        const cancel_btn = document.querySelector(".btn-cancel")
+        cancel_btn.addEventListener("click",()=>{
+            path_list.classList.remove("hide")
+            CreatePath.classList.add("hide")
+        })
+
+        // sự kiện click vào field
+        const field_option = document.querySelectorAll(".SelectField_option")
+        field_option.forEach(el=>{
+            el.addEventListener("click",()=>{
+                el.classList.toggle("active_subject");
+            })
+        })
+
+        // thêm subject
+        const subjects = [
+            {p:"Html"},
+            {p:"Css"},
+            {p:"Java"},
+            {p:"Javascrip"},
+            {p:"SQL"},
+            {p:"Pyhon"},
+            {p:"PHP"},
+            {p:"C"},
+            {p:"C++"},
+            {p:"C#"},
+            {p:"Bootstrap 3"},
+            {p:"Bootstrap 4"},
+            {p:"Bootstrap 5"},
+            {p:"React"},
+            {p:"MySql"},
+            {p:"jQuery"},
+            {p:"Django"},
+            {p:"NumPy"},
+            {p:"R"},
+            {p:"Node.js"},
+            {p:"Pandas"},
+            {p:"Git"},
+            {p:"AngularJS"},
+            {p:"Angular"},
+            {p:"TypeScript"},
+            {p:"PostgreSQL"},
+            {p:"MongoDB"},
+            {p:"ASP"},
+            {p:"Go"},
+            {p:"Kotlin"},
+            {p:"AWS ML"},
+            {p:"SASS"},
+            {p:"Vue.js"},
+            {p:"DSA"},
+            {p:"SciPy"},
+            {p:"Statistics"},
+            {p:"W3.CSS"},
+            {p:"Programming"},
+            {p:"Rust"},
+            {p:"Bash"},
+            {p:"XML"},
+            {p:"Excel"},
+            {p:"Accessibility"},
+            {p:"AWS Serverless"},
+            {p:"AWS Cloud"},
+            {p:"Cyber Security"}
+        ]
+        const container = document.getElementById("js-select_subject")
+
+        subjects.forEach(subject => {
+            container.innerHTML += `
+                <div class="subject_option grid__column-3">
+                    <div class="tick_box"></div>
+                    <p class="subject_name">${subject.p}</p>
+                </div>`;
+        });
+    
+        // sự kiện click
+        const subjects_option = document.querySelectorAll(".subject_option")
+        subjects_option.forEach(el=>{
+            el.addEventListener("click",()=>{
+                el.classList.toggle("active_subject");
+                const tick = el.querySelector(".tick_box");
+    
+                // nếu đang active thì thêm dấu tick
+                if (el.classList.contains("active_subject")) {
+                    tick.innerHTML = "✓";
+                } else {
+                    tick.innerHTML = "";
+                }
+            })
+
+        })
+    </script>
+</body>
+<script src="./js/cousera_list.js"></script>
+<script src="./js/include.js"></script>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dep up</title>
+    <link rel="icon" href="../assets/icon/logo.svg">
+    <link rel="stylesheet" href="../css/base/rest.css">
+    <link rel="stylesheet" href="../assets/fontawesome-free-6.7.2-web/css/all.css">
+    <link rel="stylesheet" href="../css/base/base.css">
+    <link rel="stylesheet" href="../css/base/error.css">
+    <link rel="stylesheet" href="../css/challendeInside.css">
+</head>
+<body class="fade-in">
+    <div data-include="../baseHtml/header-login.html"></div>
+    <div class="container">
+        <div class="grid">
+            <div class="grid__row">
+                <div class="grid__column-2" data-include="../baseHtml/navigation.html"></div>
+                <div class="grid__column-10">
+                    <div class="back mt-32 title-sub"><i class="mr-12 fa-solid fa-arrow-left-long"></i>Back to Challenges</div>
+                     <div class="couserPage_header card__element p-32 margin-16">
+                        <h1 class="title">Java</h1>
+                        <p class="title-sub">Practice coding. Get better. One challenge at a time.<br>
+                            You'll learn faster by solving real problems.</p>
+                        <div class="">
+                            <div class="challenge-item mr-12 btn">Start Now</div>
+                            <span class="title-sub">Next Challenge: Introduction and Basics</span>
+                        </div>
+                    </div>
+                    <div class="grid__row">
+                        <div class="container_challenges p-32 margin-16 grid__full-width couserPage_list">
+                                <!-- Challenge 1 -->
+                                <div class="challenge-item">
+                                    <div class="challenge-header">
+                                        <h3 class="challenge-title">Introduction and Basics <span class="challenge-progress">0/1</span></h3>
+                                    </div>
+                                    <div class="grid__full-width card__courser-item challenge-content">
+                                        <h3 class="tital_hover challenge-title">Introduction and Basics</h3>
+                                        <button class="challenge-btn">Start Challenge</button>
+                                    </div>
+                                </div>
+
+                                <!-- Challenge 2 -->
+                                <div class="challenge-item">
+                                    <div class="challenge-header">
+                                        <h3 class="challenge-title">Output <span class="challenge-progress">0/1</span></h3>
+                                    </div>
+                                    <div class="grid__full-width card__courser-item challenge-content">
+                                        <h3 class="tital_hover challenge-title">Output</h3>
+                                        <button class="challenge-btn">Start Challenge</button>
+                                    </div>
+                                </div>
+
+                                <!-- Challenge 3 -->
+                                <div class="challenge-item">
+                                    <div class="challenge-header">
+                                        <h3 class="challenge-title">Variables <span class="challenge-progress">0/1</span></h3>
+                                    </div>
+                                    <div class="grid__full-width card__courser-item challenge-content">
+                                        <h3 class="tital_hover challenge-title">Variables</h3>
+                                        <button class="challenge-btn">Start Challenge</button>
+                                    </div>
+                                </div>
+
+                                <!-- Challenge 4 -->
+                                <div class="challenge-item">
+                                    <div class="challenge-header">
+                                        <h3 class="challenge-title">Data Types <span class="challenge-progress">0/1</span></h3>
+                                    </div>
+                                    <div class="grid__full-width card__courser-item challenge-content">
+                                        <h3 class="tital_hover challenge-title">Data Types</h3>
+                                        <button class="challenge-btn">Start Challenge</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+        <!-- Thông báo bảo trì (ẩn ban đầu) -->
+    <div class="pwa-maintenance" style="display: none;">
+        <span class="close">×</span>
+        <h3>Lịch Bảo Trì</h3>
+        <p>Chức năng này đang được bảo trì. Vui lòng thử lại sau!</p>
+    </div>
+    <div class="overlay" style="display: none;"></div>
+</body>
+<script src="../js/include.js"></script>
+<script>
+    // click quay lại
+    const returnBack = document.querySelector(".back")
+    returnBack.addEventListener('click',el=>{
+        window.location.href="../challendes.html"
+    })
+
+    // Hiển thị thông báo khi click vào challenge-item hoặc con của nó
+    document.querySelectorAll('.challenge-item').forEach(item => {
+        item.addEventListener('click', function(e) {
+            // Hiển thị overlay và thông báo
+            document.querySelector('.overlay').style.display = 'block';
+            document.querySelector('.pwa-maintenance').style.display = 'block';
+        });
+    });
+
+    // Đóng thông báo khi click nút × hoặc overlay
+    document.querySelector('.pwa-maintenance .close').addEventListener('click', function() {
+        document.querySelector('.overlay').style.display = 'none';
+        document.querySelector('.pwa-maintenance').style.display = 'none';
+    });
+
+    document.querySelector('.overlay').addEventListener('click', function() {
+        this.style.display = 'none';
+        document.querySelector('.pwa-maintenance').style.display = 'none';
+    });
+</script>
+</html>

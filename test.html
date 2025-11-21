@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dep up</title>
+    <link rel="icon" href="./assets/icon/logo.svg">
+    <link rel="stylesheet" href="./assets/fontawesome-free-6.7.2-web/css/all.css">
+    <link rel="stylesheet" href="./css/base/rest.css">
+    <link rel="stylesheet" href="./css/base/base.css">
+    <link rel="stylesheet" href="./css/test.css">
+</head>
+<body class="fade-in">
+    <div class="container">
+        
+    </div>
+</body>
+<script src="./js/include.js"></script>
+<script>
+    const questions = [
+        {
+            percent:"percent0",
+            question:"Which of the following HTML elements are Inline elements?",
+            answer1:"&lt;div&gt;",
+            answer2:"&lt;span&gt;",
+            answer3:"&lt;img&gt;",
+            answer4:"&lt;link&gt;",
+        },
+        {   
+            percent:"percent1",
+            question:"Which tag in HTML is used to create a hyperlink?",
+            answer1:"&lt;button&gt;",
+            answer2:"&lt;a&gt;",
+            answer3:"&lt;link&gt;",
+            answer4:"&lt;img&gt;",
+        },
+        {
+            percent:"percent2",
+            question:"What is the basic structure of an HTML document?",
+            answer1:"&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;/body&gt;&lt;/html&gt;",
+            answer2:"&lt;html&gt;&lt;title&gt;&lt;/title&gt;&lt;body&gt;&lt;/body&gt;&lt;/html&gt;",
+            answer3:"&lt;head&gt;&lt;title&gt;&lt;/title&gt;&lt;body&gt;&lt;/body&gt;&lt;/head&gt;",
+            answer4:"&lt;HTML&gt;&lt;BODY&gt;&lt;/BODY&gt;&lt;/HTML&gt;",
+        },
+        {
+            percent:"percent3",
+            question:"What is the correct syntax to create an external link in HTML?",
+            answer1:"&lt;a&gt; href='https://www.example.com'&gt;Click here&lt;/a&gt;",
+            answer2:"&lt;link href='https://www.example.com'&gt;Click here&lt;/link&gt;",
+            answer3:"&lt;a&gt; link='https://www.example.com'&gt;Click here&lt;/a&gt;",
+            answer4:"&lt;extlink='https://www.example.com'&gt;Click here&lt;/extlink&gt;",
+        },
+        {
+            percent:"percent4",
+            question:"What does the &lt;b&gt; HTML tag represent in a web document?",
+            answer1:"Bold Text",
+            answer2:"Background color",
+            answer3:"Bullet Point",
+            answer4:"Image",
+        },
+    ]
+
+
+    const content_question = document.querySelector(".container")
+    questions.forEach(el=>{
+        content_question.innerHTML +=`
+            <div class="content hide">
+                <div class="tital"><div class="svg_html logo__size-32"></div>HTML Practice Test</div>
+                <div class="line_percent">
+                    <div class="percent ${el.percent}"></div>
+                </div>
+                <div class="question">${el.question}</div>
+                <div class="lst_answer">
+                    <div class="answer">
+                        <input type="checkbox" name="" id="">
+                        ${el.answer1}
+                    </div>
+                    <div class="answer">
+                        <input type="checkbox" name="" id="">
+                        ${el.answer2}
+                    </div>
+                    <div class="answer">
+                        <input type="checkbox" name="" id="">
+                        ${el.answer3}
+                    </div>
+                    <div class="answer">
+                        <input type="checkbox" name="" id="">
+                        ${el.answer4}
+                    </div>
+                </div>
+                <div class="btn">Next</div>
+            </div>
+        `
+    })
+
+content_question.innerHTML += `
+    <div class="content celebration hide">
+        <div class="tital"><div class="svg_confetti logo__size-32"></div>Practice Test Results</div>
+        <div class="question mt-12">You have finished the test!</div>
+        <div class="question"><b>You got 5 of 5 questions correct</b></div>
+        <div class="lst_answer">
+            <div class="answer answer_last">
+                Which of the following HTML elements are Inline elements?
+                <div class="correct"><i class="fa-solid fa-circle-check"></i>Correct</div>
+                </div>
+            <div class="answer answer_last">
+                Which tag in HTML is used to create a hyperlink?
+                <div class="correct"><i class="fa-solid fa-circle-check"></i>Correct</div>
+                </div>
+            <div class="answer answer_last">
+                What is the basic structure of an HTML document?
+                <div class="correct"><i class="fa-solid fa-circle-check"></i>Correct</div>
+                </div>
+            <div class="answer answer_last">
+                What is the correct syntax to create an external link in HTML?
+                <div class="correct"><i class="fa-solid fa-circle-check"></i>Correct</div>
+                </div>
+            <div class="answer answer_last">
+                What does the &lt;b&gt; HTML tag represent in a web document?
+                <div class="correct"><i class="fa-solid fa-circle-check"></i>Correct</div>
+                </div>
+        </div>
+        <div class="btn Finish">Finish</div>
+    </div>
+`
+
+    let indexs = 0
+    const items = document.querySelectorAll(".content")
+    const last = document.querySelector(".celebration")
+    const click_next = document.querySelectorAll(".btn")
+    if (indexs === 0) {items[indexs].classList.remove("hide")}
+    click_next.forEach(el=>{
+       el.addEventListener("click", ()=>{
+            if (indexs <4) {
+                items[indexs].classList.add("hide")
+                ++indexs
+                items[indexs].classList.remove("hide")
+            } else {
+                items[indexs].classList.add("hide")
+                last.classList.remove('hide')
+        }
+       })
+    })
+
+    const finish = document.querySelector(".Finish")
+    finish.addEventListener('click',() =>{
+        window.location.href='practice.html'
+    })
+
+</script>
+</html>

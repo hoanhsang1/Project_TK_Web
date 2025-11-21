@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dep up</title>
+    <link rel="icon" href="./assets/icon/logo.svg">
+    <link rel="stylesheet" href="./css/base/rest.css">
+    <link rel="stylesheet" href="./assets/fontawesome-free-6.7.2-web/css/all.css">
+    <link rel="stylesheet" href="./css/base/base.css">
+    <link rel="stylesheet" href="./css/practice.css">
+    <link rel="stylesheet" href="./css/challendes.css">
+    <link rel="stylesheet" href="./css/courses.css">
+</head>
+<body class="fade-in">
+    <div data-include="baseHtml/header-login.html"></div>
+    <div class="container">
+        <div class="grid">
+            <div class="grid__row">
+                <div class="grid__column-2" data-include="baseHtml/navigation.html"></div>
+                <div class="grid__column-10">
+                    <div class="couserPage_header card__element p-32 margin-16">
+                        <h1 class="title">Code Challenges</h1>
+                        <p class="title-sub mb-64">Practice coding. Get better. One challenge at a time.<br>
+                            You'll learn faster by solving real problems.</p>
+                    </div>
+                    <div class="grid__row">
+                        <div class="container_challenges card__element p-32 margin-16 grid__full-width couserPage_list">
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+</body>
+<script src="./js/include.js"></script>
+<script src="./js/practice.js"></script>
+<script>
+    const challenges = document.querySelector(".container_challenges")
+    Allpractice.forEach(el=>{
+        challenges.innerHTML += `
+            <div class="grid__column-3 reveal">
+                <div class="item_challende item_practice card__courser-item">
+                    <div class="logo">
+                        <div class="${el.logo} logo__size-32"></div>
+                    </div>
+                    <h3 class="m-0 mt-12 text_center practice_tital card__courser-name grid__full-width">${el.name}</h3>
+                    <p class=" mt-12 practice_sub-tital .card__courser-info">${el.progress}</p>
+                    <div class="progress-bar">
+                    <div class="progress-bar-fill"></div>
+                </div>
+            </div>
+        `
+    })
+    
+    // sự kiện click vào challende
+    const item_challende = document.querySelectorAll(".item_challende")
+    item_challende.forEach(el=>{
+        el.addEventListener("click",item=>{
+            const nameElement = el.querySelector('.practice_tital');
+            const name = nameElement.textContent.trim().toLowerCase();
+            window.location.href=`./challendes/challende_${name}.html`
+        })
+    })
+</script>
+</html>

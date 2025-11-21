@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dep up</title>
+    <link rel="icon" href="./assets/icon/logo.svg">
+    <link rel="stylesheet" href="./css/base/rest.css">
+    <link rel="stylesheet" href="./assets/fontawesome-free-6.7.2-web/css/all.css">
+    <link rel="stylesheet" href="./css/base/base.css">
+    <link rel="stylesheet" href="./css/base/error.css">
+    <link rel="stylesheet" href="./css/coursea_html.css">
+    <link rel="stylesheet" href="./css/html.css">
+
+</head>
+<body class="fade-in">
+    <div data-include="baseHtml/header-login.html"></div>
+    <div class="container">
+        <div class="grid">
+            <div class="grid__row">
+                <div class="grid__column-2" data-include="baseHtml/navigation.html"></div>
+                <di class="course_info-tital grid__column-7-5">
+                    <div class="couserPage_header card__element p-32 margin-16 ele_center">
+                        <iframe 
+                            width="80%";
+                            height="300px";
+                            src="https://www.youtube.com/embed/videoseries?list=PLP9IO4UYNF0VdAajP_5pYG-jG2JRrG72s" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                        <div class="study_zone card__element p-32 margin-16 couserPage_list course_info-detail">
+                            <h3 class="benefit_tital">1. What is HTML Structure?</h3>
+                            <p class="mb-32">HTML structure refers to how HTML elements are organized on a webpage. It starts with the <code>&lt;!DOCTYPE html&gt;</code> declaration and includes the essential tags that form the skeleton of every web page.</p>
+                            <div class="mb-32 line_b"></div>
+                            <h3 class="benefit_tital">2. Main Structural Elements</h3>
+                            <ul class="mb-32 line_b">
+                                <li><code>&lt;html&gt;</code> - Root element that wraps all HTML content</li>
+                                <li><code>&lt;head&gt;</code> - Contains meta info like title, styles, and links</li>
+                                <li class="mb-32"><code>&lt;body&gt;</code> - Contains the visible content of the page</li>
+                            </ul>
+                            <h3 class="benefit_tital">3. Basic Example</h3>
+                            <pre class="mb-32 line_b"><code class="mb-32">
+                        &lt;!DOCTYPE html&gt;
+                            &lt;html&gt;
+                                &lt;head&gt;
+                                    &lt;title&gt;My First Page&lt;/title&gt;
+                                &lt;/head&gt;
+                                &lt;body&gt;
+                                    &lt;h1&gt;Hello, world!&lt;/h1&gt;
+                                &lt;/body&gt;
+                            &lt;/html&gt;
+                            </code></pre>
+                            <h3 class="benefit_tital">4. Why Structure Matters?</h3>
+                            <p>A clear and consistent HTML structure ensures your webpage is accessible, easy to maintain, and search engine friendly.</p>
+                           
+                <div class="course_info-tital grid__column-2-5 card__element slidebar_couresInside">
+                    <div class="slidebar_coures-content">
+                       <div class="course_info-subject">
+                            <div class="course_info-subjectTital">
+                                1. HTML Basics
+                                <i class="fa-solid fa-angle-down"></i>
+                            </div>
+                            <div class="subject_list">
+                                <div class="course_info-subSubject">1. Structure <span>06:20</span></div>
+                                <div class="course_info-subSubject">2. Text <span>01:00</span></div>
+                                <div class="course_info-subSubject">3. Links <span>07:35</span></div>
+                                <div class="course_info-subSubject">4. Images <span>03:20</span></div>
+                                <div class="course_info-subSubject">5. Line breaks, horizontal lines  <span>10:45</span></div>
+                            </div>
+                        </div>
+                        <div class="course_info-subject">
+                            <div class="course_info-subjectTital">
+                                2. HTML Elements & Layout
+                                <i class="fa-solid fa-angle-down"></i>
+                            </div>
+                            <div class="subject_list">
+                                <div class="course_info-subSubject">1. Tables <span>05:20</span></div>
+                                <div class="course_info-subSubject">2. Forms <span>07:23</span></div>
+                                <div class="course_info-subSubject">3. Semantic elements <span>06:20</span></div>
+                                <div class="course_info-subSubject">4. Div & Span <span>03:20</span></div>
+                                <div class="course_info-subSubject">5. Embedding <span>09:20</span></div>
+                            </div>
+
+                        </div>
+                        <div class="course_info-subject">
+                            <div class="course_info-subjectTital">
+                                3. Attributes & Best Practices
+                                <i class="fa-solid fa-angle-down"></i>
+                            </div>
+                            <div class="subject_list">
+                                <div class="course_info-subSubject">1. Global attributes <span>11:39</span></div>
+                                <div class="course_info-subSubject">2. Accessibility <span>13:12</span></div>
+                                <div class="course_info-subSubject">3. SEO-friendly structure <span>19:43</span></div>
+                                <div class="course_info-subSubject">4. Clean, valid code <span>8:10</span></div>
+                                <div class="course_info-subSubject">5. Responsive basics with meta viewport <span>25:42</span></div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="./js/include.js"></script>
+<script>
+    const clickShow = document.querySelectorAll(".course_info-subject")
+    clickShow.forEach(el=>{
+        el.addEventListener("click",()=>{
+            const subjectList = el.querySelector(".subject_list")
+            const plus_minus = el.querySelector(".fa-solid")
+            subjectList.classList.toggle('show')
+            plus_minus.classList.toggle('fa-angle-up')
+            plus_minus.classList.toggle('fa-angle-down')
+
+        })
+    })
+
+</script>
+</html>

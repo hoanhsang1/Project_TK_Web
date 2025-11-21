@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dep up</title>
+    <link rel="icon" href="./assets/icon/logo.svg">
+    <link rel="stylesheet" href="./css/base/rest.css">
+    <link rel="stylesheet" href="./css/base/base.css">
+    <link rel="stylesheet" href="./css/home.css">
+</head>
+<body>
+    <div data-include="baseHtml/header.html"></div>
+    <div class="slider">
+        <div class="slider_content">
+            <h1>Learn to Code</h1>
+            <h3>Learn to change the world</h3>
+            <input src="./dashboard.html"" type="button" value="Start Now">
+        </div>
+        <div class="card-container">
+            <!-- Đăng nhập -->
+            <div class="card login active" id="loginCard">
+                <h2>Login</h2>
+                <input id="username--login" type="text" placeholder="User name">
+                <input type="password" placeholder="Password">
+                <button><a href="./dashboard.html">Login</a></button>
+                <p>No account? <a onclick="showRegister()">register</a></p>
+            </div>
+
+            <!-- Đăng ký -->
+            <div class="card register" id="registerCard">
+                <h2>Sign Up</h2>
+                <input id="username--register" type="text" placeholder="User name">
+                <input type="email" placeholder="Email">
+                <input type="password" placeholder="Password">
+                <button><a href="./dashboard.html">Sign Up</a></button>
+                <p>Already have an account? <a onclick="showLogin()">Login</a></p>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="./js/include.js"></script>
+<script src="./js/card_change.js"></script>
+</html>

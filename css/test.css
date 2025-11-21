@@ -1,0 +1,140 @@
+.container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.content {
+    background-color: var(--white-color);
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 32px 32px 16px 32px;
+    width: 600px;
+}
+
+.tital {
+    display: flex;
+    color: #000;
+    gap: 10px;
+    font-size: 22px;
+    font-weight: 700;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.line_percent {
+    width: 100%;
+    height: 6px;
+    background-color: #ccc;
+    margin: 14px 0;
+    border-radius: 20px;
+}
+
+.percent {
+    width: 0;
+    height: 6px;
+    background-color: var(--main-color);
+    margin: 12px 0;
+    border-radius: 20px;
+    transition: width 0.3 ease;
+}
+
+.percent0 {
+    width: 0;
+}
+
+.percent1 {
+    width: 25%;
+}
+
+.percent2 {
+    width: 50%;
+}
+
+.percent3 {
+    width: 75%;
+}
+
+.percent4 {
+    width: 100%;
+}
+
+
+.question {
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+.lst_answer {
+    
+}
+
+.answer {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    border: 1px solid #ccc;
+    gap: 10px;
+    margin: 14px 0;
+    padding: 14px;
+    font-size: 16px;
+    border-radius: 8px;
+}
+
+
+.answer_last {
+    justify-content: space-between;
+    background-color: #e6ffee; /* nền xanh nhạt */
+    border-left: 4px solid #28a745; /* xanh lá */
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+}
+
+.correct {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    color: #28a745;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.accordion {
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.accordion-question {
+    padding: 12px;
+    background: #f5f5f5;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.accordion-question:hover {
+    background: #e0e0e0;
+}
+
+.accordion-answer {
+    padding: 10px 16px;
+    background: #e6ffee;
+    border-top: 1px solid #ccc;
+}
+
+.answer.green {
+    color: #28a745;
+    padding: 6px 0;
+    font-weight: 500;
+}
+
+.hide {
+    display: none;
+}

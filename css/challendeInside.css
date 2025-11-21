@@ -1,0 +1,60 @@
+.back {
+    font-size: var(--text-size);
+    color: var(--text-color);
+    background-color: rgba(0, 0,0, 0);
+    padding: 8px;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.back:hover {
+    opacity: 0.5;
+}
+.challenge-item {
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.challenge-header {
+    margin-bottom: 8px;
+}
+
+.challenge-title {
+    font-size: 16px;
+    font-weight: 500;
+    margin: 0;
+    display: inline-block;
+}
+
+.challenge-progress {
+    color: #6c757d;
+    font-size: 14px;
+    margin-left: 8px;
+}
+
+.challenge-content {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center;
+    flex-grow: 1;
+}
+
+.challenge-btn {
+    padding: 8px 12px;
+    font-size: 14px;
+    background-color: #fff;
+    border: 2px solid var(--main-color);
+    border-radius: 8px;
+    cursor: pointer;
+    color: var(--main-color);
+}
+
+.challenge-btn:hover {
+    background-color: var(--main-color);
+    color: #fff;
+}
+
+.challenge-item:hover .tital_hover {
+    color: var(--main-color);
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dep up</title>
+    <link rel="icon" href="./assets/icon/logo.svg">
+    <link rel="stylesheet" href="./css/base/rest.css">
+    <link rel="stylesheet" href="./css/base/base.css">
+</head>
+<body class="fade-in">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+            background-color: #fff;
+        }
+
+        .countdown-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 999;
+            width: 100vw;
+            height: 100vh;
+            background-color: #fff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            font-size: 24px;
+        }
+
+        .count-number {
+            font-size: 100px;
+            font-weight: bold;
+            color: var(--main-color);
+            margin: 32px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="countdown-container">
+        <h2>HTML Practice Test starts in</h2>
+        <div class="count-number" id="count-number">3</div>
+        <p>Get ready...</p>
+    </div>
+
+    <script>
+        let countdown = 5;
+        const number = document.getElementById("count-number");
+
+        function startCountdown() {
+            number.textContent = countdown;
+            countdown--;
+
+            if (countdown >= 0) {
+                setTimeout(startCountdown, 1000);
+            } else {
+                window.location.href = "./test.html";
+            }
+        }
+
+        startCountdown();
+    </script>
+    
+</body>
+<script src="./js/include.js"></script>
+</html>

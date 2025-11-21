@@ -1,0 +1,59 @@
+.container_bookmark {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    height: 100%;
+    background-color: var(--white-color);
+    margin: 0 28px;
+}
+
+.container_bookmark .item_bookmark {
+    display: inline-block;
+    font-size: 14px;
+    width: 100%;
+    position: relative;
+}
+
+.item_bookmark .logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    background-color: #f5f6f7;
+}
+
+.item_bookmark .bookmark_sub-tital {
+    color: #6a6a6a;
+}
+
+.item_bookmark .bookmark_tital {
+    font-size: 20px;
+}
+
+
+.item_bookmark .bookmark_status {
+    border-top: 1px solid #6a6a6a;
+    margin-top: 1.6rem;
+    color: #6a6a6a;
+    padding-top: 1.6rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.item_bookmark .complete_status {
+
+}
+
+.item_bookmark .bookmark_day {
+
+}
+
+.bookmark_logo {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    font-size: 20px;
+    color: var(--main-color);
+}

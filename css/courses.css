@@ -1,0 +1,91 @@
+.couserPage_header {
+    margin-bottom: 0;
+}
+
+.couserPage_list {
+
+}
+
+.couserPage_Menunav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.couserPage_nav {
+    
+}
+
+.couserPage_nav li{
+    position: relative;
+    display: inline-block;
+    padding: 8px 12px;
+}
+
+.couserPage_nav li a {
+    color: var(--text-color);
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.couserPage_nav li a::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background-color: var(--main-color);
+    width: 0;
+    height: 2px;
+    transition: width 0.3s ease;
+}
+
+.couserPage_nav li:hover a::after {
+    width: 100%;
+}
+
+.couserPage_nav li:hover a {
+    color: var(--main-color);
+}
+
+.couserPage_search {
+    position: relative;
+}
+
+.couserPage_search i {
+    position: absolute;
+    top: 50%;
+    left: 12px;
+    transform: translateY(-50%);
+    color: var(--text-color);
+    font-size: 1.6rem;
+    z-index: 1;
+    pointer-events: none; /* không cản trở khi click vào input */
+    transition: transform 0.3s ease;
+}
+
+.couserPage_search input {
+    display: inline-block;
+    outline: none;
+    border: 1px solid var(--text-color);
+    border-radius: 10px;
+    padding: 6px 8px 6px 36px; /* chừa chỗ bên trái cho icon */
+    font-size: var(--text-size);
+    width: 100%;
+
+    transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+.couserPage_search input:focus-visible {
+    border-color: var(--main-color);
+    box-shadow: 0 0 0 4px rgba(44, 44, 207, 0.3);
+    transform: scale(1.01);
+}
+
+.couserPage_search input:focus ~ i {
+    transform: translateY(-50%) scale(1.2);
+}
+
+
+.couserPage_item {
+    margin-top: 36px;
+}

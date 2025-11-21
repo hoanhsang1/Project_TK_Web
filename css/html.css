@@ -1,0 +1,47 @@
+.slidebar_couresInside {
+    position: fixed;
+    top: 56px;
+    bottom: 0;
+    right: 0;
+    overflow-y: auto;
+}
+
+.slidebar_couresInside .slidebar_coures-content {
+    margin-left: -12px;
+    margin-right: -12px;
+}
+
+.slidebar_couresInside .course_info-subject {
+
+}
+
+.slidebar_couresInside .course_info-subjectTital {
+    display: flex;
+    padding: 16px 18px;
+    font-size: 14px;
+    font-weight: 300;
+    border-radius: 0;
+    border-top: none;
+    justify-content: space-between;
+}
+
+.slidebar_couresInside .subject_list {
+
+}
+
+.slidebar_couresInside .course_info-subSubject {
+        display: flex;
+    justify-content: space-between;
+    padding-left: 20px;
+    padding-right: 20px;
+    align-items: center;
+}
+
+
+.study_zone {
+    font-size: 16px;
+}
+
+.study_zone h3{
+    font-size: 24px;
+}

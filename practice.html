@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dep up</title>
+    <link rel="icon" href="./assets/icon/logo.svg">
+    <link rel="stylesheet" href="./css/base/rest.css">
+    <link rel="stylesheet" href="./css/base/base.css">
+    <link rel="stylesheet" href="./css/practice.css">
+</head>
+<body class="fade-in">
+
+    <div data-include="baseHtml/header-login.html"></div>
+    <div class="container">
+        <div class="grid">
+            <div class="grid__row">
+                <div class="grid__column-2" data-include="baseHtml/navigation.html"></div>
+                <div class="grid__column-10">
+                    <div class="couserPage_header card__element p-32 margin-16">
+                        <h1 class="title">Practice Tests</h1>
+                        <p class="title-sub mb-64">Take tests to find your skill level and get evaluations.<br>
+                            See what you're good at and where to improve.</p>
+                
+                    </div>
+                    <div class="grid__row">
+                        <div class="card__element p-32 margin-16 grid__full-width couserPage_list">
+                            <div class="couserPage_Menunav">
+                                <ul class="couserPage_nav">
+                                    <li><a href="">All</a></li>
+                                    <li><a href="">Programming</a></li>
+                                    <li><a href="">Web Development</a></li>
+                                    <li><a href="">Databases & Backend</a></li>
+                                    <li><a href="">Data Analytics</a></li>
+                                </ul>
+                                <div class="couserPage_search">
+                                    <input class="" type="search" name="" id="" placeholder="Filter by name...">
+                                    <i class="fa-solid fa-magnifying-glass"></i>
+                                </div>
+                            </div>
+                            <div class="grid__row">
+                                <div class="container_practice card__element grid__full-width">
+                                    
+                                </div>
+                            </div> 
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal">
+        <div class="modal_content">
+            <div class="logo">
+                <div class="svg_html logo__size-60"></div>
+            </div>
+            <h3 class="test_tital">HTML Test</h3>
+            <div class="test_desc text_center">Start the HTML Practice Test to find your skill level and get your evaluation.</div>
+            <div class="test_status">
+                Time: <span class="time">45-60 min</span>
+                Questions: <span class="time">About 60</span>
+            </div>
+            <div id="test" class="text_center btn grid__full-width"><a href="./count_quiz.html">Start test</a></div>
+            <div class="close"><i class="fa-solid fa-xmark"></i></div>
+        </div>
+    </div>
+</body>
+<script src="./js/include.js"></script>
+<script src="./js/practice.js"></script>
+</html>

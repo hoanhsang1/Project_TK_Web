@@ -1,0 +1,232 @@
+.one {
+    opacity: 0;
+    
+    pointer-events: none;
+    transition: all 0.3s ease;
+}
+
+.couserPage_header {
+    margin-bottom: 0;
+}
+
+.couserPage_list {
+    margin: 0 28px !important;
+}
+
+.couserPage_Menunav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.couserPage_nav {
+    
+}
+
+.couserPage_nav li{
+    position: relative;
+    display: inline-block;
+    padding: 8px 12px;
+}
+
+.couserPage_nav li a {
+    color: var(--text-color);
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.couserPage_nav li a::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background-color: var(--main-color);
+    width: 0;
+    height: 2px;
+    transition: width 0.3s ease;
+}
+
+.couserPage_nav li:hover a::after {
+    width: 100%;
+}
+
+.couserPage_nav li:hover a {
+    color: var(--main-color);
+}
+
+.couserPage_search {
+    position: relative;
+}
+
+.couserPage_search i {
+    position: absolute;
+    top: 50%;
+    left: 12px;
+    transform: translateY(-50%);
+    color: var(--text-color);
+    font-size: 1.6rem;
+    z-index: 1;
+    pointer-events: none; /* không cản trở khi click vào input */
+    transition: transform 0.3s ease;
+}
+
+.couserPage_search input {
+    display: inline-block;
+    outline: none;
+    border: 1px solid var(--text-color);
+    border-radius: 10px;
+    padding: 6px 8px 6px 36px; /* chừa chỗ bên trái cho icon */
+    font-size: var(--text-size);
+    width: 100%;
+
+    transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+.couserPage_search input:focus-visible {
+    border-color: var(--main-color);
+    box-shadow: 0 0 0 4px rgba(44, 44, 207, 0.3);
+    transform: scale(1.01);
+}
+
+.couserPage_search input:focus ~ i {
+    transform: translateY(-50%) scale(1.2);
+}
+
+.container_practice {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    height: 100%;
+    background-color: var(--white-color);
+    margin-top: 36px;
+}
+
+.container_practice .item_practice {
+    display: inline-block;
+    font-size: 14px;
+    width: 100%;
+    position: relative;
+}
+
+.item_practice .logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    background-color: #f5f6f7;
+}
+
+.item_practice .practice_sub-tital {
+    color: #6a6a6a;
+}
+
+.item_practice .practice_tital {
+    font-size: 20px;
+}
+
+
+.modal {
+    position: fixed;
+    bottom: 0;
+    top: 0;
+    right: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+    z-index: 99;
+    background-color: rgba(0, 0, 0, 0.3);
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s ease;
+}
+
+.show {
+    opacity: 1;
+    pointer-events: all;
+}
+
+@keyframes popupZoom {
+    0% {
+        transform: scale(0.7);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+
+.modal_content {
+    position: relative;
+    display: flex;
+    background-color: var(--white-color);
+    border-radius: 8px;
+    padding-top: 40px;
+    padding-bottom: 24px;
+    padding-left: 32px;
+    padding-right: 32px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    width: 450px;
+    height: 360px;
+    transform: scale(0.7);
+    opacity: 0;
+    transition: all 0.3s ease;
+    animation: popupZoom 0.4s ease forwards;
+}
+
+.logo {
+
+}
+
+.test_tital {
+    font-size: 22px;
+}
+
+.test_desc {
+    color: #6a6a6a;
+    font-size: 14px;
+}
+
+.test_status {
+    color: #6a6a6a;
+    font-size: 14px;
+    margin-top: 28px;
+    margin-bottom: 8px;
+}
+
+.time {
+    padding: 6px 10px;
+    background-color: #F5F6F7;
+    border-radius: 8px;
+    margin-left: 5px;
+}
+
+.close {
+    display: flex;
+    position: absolute;
+    top: 20px;
+    right: 22px;
+    font-size: 24px;
+    color: var(--text-color);
+    height: 45px;
+    width: 45px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+
+}
+
+.close:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+
